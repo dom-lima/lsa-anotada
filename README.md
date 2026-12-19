@@ -2,7 +2,7 @@
 
 *Estudo jurisprudencial do Supremo Tribunal Federal e do Superior Tribunal de Justiça.*
 
-Lei das Sociedades Anônimas (Lei nº 6.404/1976, arts. 1º a 300 e dispositivos com sufixo alfabético), anotada com jurisprudência do STF e do STJ, artigo por artigo. Edição em vade-mécum.
+Lei das Sociedades Anônimas anotada. Estudo jurisprudencial do Supremo Tribunal Federal e do Superior Tribunal de Justiça.
 
 **Autor:** Domingos José de Souza Lima Júnior
 **Data:** Realizado em 19 de dezembro de 2026
